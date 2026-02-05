@@ -6,7 +6,7 @@ MDS plots for dimensionality reduction, clustering for grouping channels, and a 
 ## Demo
 
 Add your YouTube link here once uploaded  
-Demo video: https://youtu.be/YOUR_VIDEO_ID
+Demo video: https://youtu.be/yQzSz2IGqck
 
 ## Dataset
 
